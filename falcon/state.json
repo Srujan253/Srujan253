@@ -2,7 +2,7 @@
   "snapshot": {
     "github_user": "Srujan253",
     "leetcode_user": "SrujanHM",
-    "observed_date": "2026-12-09",
+    "observed_date": "2026-12-10",
     "github_daily": {
       "2023-01-01": 0,
       "2023-01-02": 0,
@@ -1538,7 +1538,7 @@
     "leetcode_medium": 55,
     "leetcode_hard": 4,
     "leetcode_total_solved": 178,
-    "leetcode_ranking": 1011540,
+    "leetcode_ranking": 1012571,
     "languages": [
       {
         "name": "JavaScript",
@@ -1580,10 +1580,10 @@
     "total_golden_apples": 161,
     "today_red_apples": 0,
     "today_golden_apples": 0,
-    "recent_red_apples": 1,
-    "recent_golden_apples": 1,
+    "recent_red_apples": 0,
+    "recent_golden_apples": 0,
     "streak_days": 0,
-    "quiet_days": 2,
+    "quiet_days": 3,
     "is_resting": false,
     "speed_multiplier": 1.0,
     "leetcode_total_solved": 178,
