@@ -2,7 +2,7 @@
   "snapshot": {
     "github_user": "Srujan253",
     "leetcode_user": "SrujanHM",
-    "observed_date": "2026-12-25",
+    "observed_date": "2026-12-26",
     "github_daily": {
       "2023-01-01": 0,
       "2023-01-02": 0,
@@ -1458,7 +1458,7 @@
       "2026-12-22": 0,
       "2026-12-23": 0,
       "2026-12-24": 0,
-      "2026-12-25": 0,
+      "2026-12-25": 2,
       "2026-12-26": 0,
       "2026-12-27": 0,
       "2026-12-28": 0,
@@ -1538,7 +1538,7 @@
     "leetcode_medium": 55,
     "leetcode_hard": 4,
     "leetcode_total_solved": 178,
-    "leetcode_ranking": 1019146,
+    "leetcode_ranking": 1019543,
     "languages": [
       {
         "name": "JavaScript",
@@ -1570,22 +1570,22 @@
   },
   "stats": {
     "level": 17,
-    "total_exp": 9415,
-    "xp_in_level": 455,
+    "total_exp": 9435,
+    "xp_in_level": 475,
     "xp_needed_for_next": 1155,
     "growth_stage": "PeregrineSwift",
-    "distance_km": 4088,
+    "distance_km": 4096,
     "biome": "NeonSkyline",
-    "total_red_apples": 539,
+    "total_red_apples": 541,
     "total_golden_apples": 161,
     "today_red_apples": 0,
     "today_golden_apples": 0,
-    "recent_red_apples": 0,
+    "recent_red_apples": 2,
     "recent_golden_apples": 0,
-    "streak_days": 0,
-    "quiet_days": 10,
+    "streak_days": 1,
+    "quiet_days": 1,
     "is_resting": false,
-    "speed_multiplier": 1.0,
+    "speed_multiplier": 1.08,
     "leetcode_total_solved": 178,
     "languages": [
       {
